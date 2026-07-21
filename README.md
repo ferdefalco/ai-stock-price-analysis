@@ -27,12 +27,11 @@ Install the required packages:
 pip install -r requirements.txt
 ```
 
-## Environment Variables
-
 Before running the application, create a `.env` file in the project folder and add your Groq API key:
 
 ```env
 GROQ_API_KEY=your_groq_api_key_here
+```
 
 Run the application:
 
