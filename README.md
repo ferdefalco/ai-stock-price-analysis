@@ -1,2 +1,37 @@
 # ai-stock-price-analysis
 AI-powered dashboard and analysis for stock. Built with Streamlit, Yahoo Finance, and Groq Llama models.
+
+# AI Stock Insights
+
+A stock analysis dashboard that uses market data, company news, and AI models to provide stock information and visualizations.
+
+## Installation
+
+### Run Locally
+
+Create an environment:
+
+```bash
+conda create --name deployai python=3.12
+```
+
+Activate it:
+
+```bash
+conda activate deployai
+```
+
+Install the required packages:
+
+```bash
+pip install -r requirements.txt
+```
+
+Run the application:
+
+```bash
+streamlit run app.py
+```
+
+The dashboard will open in your browser
+

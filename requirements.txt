@@ -1,0 +1,9 @@
+streamlit==1.42.2
+yfinance==0.2.54
+pandas==2.2.3
+numpy==2.2.3
+plotly==6.0.0
+groq==0.18.0
+phidata==2.7.10
+duckduckgo_search==7.5.0
+python-dotenv==1.0.1
